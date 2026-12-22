@@ -2,6 +2,20 @@
 
 All notable changes to this project are documented here. The project follows Semantic Versioning.
 
+## [1.2.0] - 2026-12-23
+
+### Added
+
+- Frozen package versions of the ML environment (`environment/ml-benchmark.lock.txt`, Python 3.11.15).
+- Clean-environment reproduction guide (`docs/REPRODUCE_RU.md`) covering stages 01-12 and the re-analysis.
+- Expression re-analysis scripts: run-level pseudobulk from STARsolo UMI counts, recount and paired calibration
+  of two runs quantified with a different index, VAR/EXP/combined benchmark and C-sensitivity of the L2 model.
+
+### Fixed
+
+- The previous expression branch used the variant gene-burden table instead of UMI-based expression;
+  expression features are now rebuilt from `Solo.out/Gene/filtered`.
+
 ## [1.1.0] - 2026-09-04
 
 ### Added

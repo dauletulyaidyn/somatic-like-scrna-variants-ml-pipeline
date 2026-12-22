@@ -1,0 +1,198 @@
+[
+ {
+  "run": "SRR14762238",
+  "header": [
+   62757,
+   4396,
+   9743053
+  ],
+  "rows_read": 9743053,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 4396,
+  "umi": 35397437.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762239",
+  "header": [
+   62757,
+   4396,
+   9701774
+  ],
+  "rows_read": 9701774,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 4396,
+  "umi": 35183111.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762240",
+  "header": [
+   62757,
+   4325,
+   9250455
+  ],
+  "rows_read": 9250455,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 4325,
+  "umi": 32722245.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762241",
+  "header": [
+   62757,
+   4344,
+   9279877
+  ],
+  "rows_read": 9279877,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 4344,
+  "umi": 32805651.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762242",
+  "header": [
+   62757,
+   4822,
+   9873447
+  ],
+  "rows_read": 9873447,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 4822,
+  "umi": 34796226.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762243",
+  "header": [
+   62757,
+   4797,
+   9849772
+  ],
+  "rows_read": 9849772,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 4797,
+  "umi": 34725072.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762244",
+  "header": [
+   56090,
+   2759,
+   638118
+  ],
+  "rows_read": 638118,
+  "complete": true,
+  "n_features": 56090,
+  "n_cells": 2759,
+  "umi": 1703306.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762245",
+  "header": [
+   62757,
+   2581,
+   6393721
+  ],
+  "rows_read": 6393721,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 2581,
+  "umi": 20882208.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762246",
+  "header": [
+   62757,
+   5339,
+   17523320
+  ],
+  "rows_read": 17523320,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 5339,
+  "umi": 68178479.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762247",
+  "header": [
+   62757,
+   5348,
+   17576225
+  ],
+  "rows_read": 17576225,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 5348,
+  "umi": 68462635.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762248",
+  "header": [
+   62757,
+   3528,
+   11226748
+  ],
+  "rows_read": 11226748,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 3528,
+  "umi": 40797348.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762250",
+  "header": [
+   62757,
+   3538,
+   11188329
+  ],
+  "rows_read": 11188329,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 3538,
+  "umi": 40547520.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762251",
+  "header": [
+   56090,
+   5874,
+   1645263
+  ],
+  "rows_read": 1645263,
+  "complete": true,
+  "n_features": 56090,
+  "n_cells": 5874,
+  "umi": 6055693.0,
+  "first_id": "ENSG00000290825.1"
+ },
+ {
+  "run": "SRR14762252",
+  "header": [
+   62757,
+   5997,
+   18528937
+  ],
+  "rows_read": 18528937,
+  "complete": true,
+  "n_features": 62757,
+  "n_cells": 5997,
+  "umi": 67276500.0,
+  "first_id": "ENSG00000290825.1"
+ }
+]
